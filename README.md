@@ -4,7 +4,7 @@
 ---
 
 ## 🏠 Overview
-**Al-Shumairy Restaurant Website** is a full-featured website for managing a restaurant. It allows displaying meals, managing orders, and accepting bookings in a modern and easy-to-use interface.  
+**Al-Shumairy Restaurant Website** is a  website for managing a restaurant. It allows displaying meals, managing orders, and accepting bookings in a modern and easy-to-use interface.  
 Built with **HTML, CSS, JavaScript, PHP, and MySQL**, fully responsive and mobile-friendly.
 
 ---
@@ -66,7 +66,7 @@ git clone https://github.com/Jamaljmeel/Al-Shumairy-Restaurants-Website.git
 Move the project to your local server folder
 
 bash
-نسخ الكود
+
 C:/xampp/htdocs/
 Create the database
 
@@ -75,12 +75,12 @@ Open phpMyAdmin
 Create a new database:
 
 nginx
-نسخ الكود
+
 al_shumairy_restaurant
 Import the SQL file located in:
 
 pgsql
-نسخ الكود
+
 /database/al_shumairy_restaurant.sql
 Start the server
 
@@ -89,11 +89,11 @@ Open XAMPP → Start Apache & MySQL
 Access the site:
 
 arduino
-نسخ الكود
+
 http://localhost/Al-Shumairy-Restaurants-Website/
 📂 Project Structure
 graphql
-نسخ الكود
+
 Al-Shumairy-Restaurant-Website/
 ├── images/              # Images and icons
 ├── assets/              # screenshots
@@ -133,7 +133,7 @@ Customizing the Theme
 Modify colors in:
 
 bash
-نسخ الكود
+
 css/style.css
 📦 Dependencies
 Bootstrap (for fast UI styling)
@@ -150,12 +150,12 @@ Fork the repository
 Create a feature branch:
 
 bash
-نسخ الكود
+
 git checkout -b feature/AmazingFeature
 Make your changes and push:
 
 bash
-نسخ الكود
+
 git push origin feature/AmazingFeature
 Open a Pull Request for review.
 
